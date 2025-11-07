@@ -103,3 +103,4 @@ pnpm generate
 - Use Nuxt auto-imports (no need to manually import `ref`, `computed`, etc.)
 - Use Nuxt Image for images: `<NuxtImg>` or `<NuxtPicture>`
 - Use Nuxt Link for navigation: `<NuxtLink to="/">`
+- **IMPORTANT**: Never include AI agent references (like Claude, GPT, etc.) in commit messages or code comments

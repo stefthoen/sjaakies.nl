@@ -1,5 +1,5 @@
 <template>
-  <footer class="bg-slate-800 text-white mt-16">
+  <footer class="bg-primary text-white mt-16">
     <div class="container mx-auto px-8 py-12">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
         <!-- Locaties van De Sjaakies -->
