@@ -18,6 +18,9 @@ logs
 .fleet
 .idea
 
+# Design files
+design
+
 # Local env files
 .env
 .env.*
