@@ -1,9 +1,12 @@
 <template>
   <div>
-    <h1>Home</h1>
+    <HeroSection />
+    <TributeSection />
+    <NewsSection />
+    <SponsorsSection />
   </div>
 </template>
 
 <script setup lang="ts">
-// Homepage
+// Homepage with all sections
 </script>
