@@ -8,7 +8,7 @@
             src="/images/home-header.png"
             alt="De Sjaakies op fietsen"
             class="rounded-2xl shadow-2xl w-full object-cover"
-          />
+          >
         </div>
 
         <!-- Right: Content -->
@@ -34,6 +34,6 @@
     </div>
 
     <!-- Decorative circle element -->
-    <div class="absolute -right-32 top-1/2 -translate-y-1/2 w-64 h-64 bg-primary rounded-full opacity-20 pointer-events-none hidden xl:block"></div>
+    <div class="absolute -right-32 top-1/2 -translate-y-1/2 w-64 h-64 bg-primary rounded-full opacity-20 pointer-events-none hidden xl:block" />
   </section>
 </template>

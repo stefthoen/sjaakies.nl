@@ -1,6 +1,7 @@
 <template>
   <div>
     <h1>Nieuws Detail</h1>
+    {{ slug }}
   </div>
 </template>
 

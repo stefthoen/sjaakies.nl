@@ -1,9 +1,9 @@
 <template>
   <div class="min-h-screen flex flex-col">
-    <Header />
+    <MainHeader />
     <main class="flex-grow">
       <slot />
     </main>
-    <Footer />
+    <MainFooter />
   </div>
 </template>

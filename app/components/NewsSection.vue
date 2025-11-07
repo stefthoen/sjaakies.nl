@@ -12,7 +12,7 @@
             src="/images/news-thumbnail.png"
             alt="De Sjaakies ontvangen donatie tijdens Profronde Westland"
             class="w-full h-64 object-cover"
-          />
+          >
           <div class="p-6">
             <h3 class="text-xl font-bold mb-3">
               De Sjaakies ontvangen donatie tijdens Profronde Westland
@@ -37,7 +37,7 @@
             src="/images/news-thumbnail.png"
             alt="De Sjaakies ontvangen donatie tijdens Profronde Westland"
             class="w-full h-64 object-cover"
-          />
+          >
           <div class="p-6">
             <h3 class="text-xl font-bold mb-3">
               De Sjaakies ontvangen donatie tijdens Profronde Westland

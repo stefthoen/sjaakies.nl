@@ -5,7 +5,7 @@
         <!-- Left: Text content -->
         <div>
           <h2 class="text-4xl font-bold mb-6">
-            Eerbetoon aan<br />Sjaak van der Ende
+            Eerbetoon aan<br>Sjaak van der Ende
           </h2>
           <div class="space-y-4 text-gray-700 leading-relaxed">
             <p>
@@ -44,17 +44,17 @@
             src="/images/home-tribute-1.png"
             alt="De Sjaakies groep activiteit"
             class="rounded-2xl shadow-lg w-full object-cover"
-          />
+          >
           <img
             src="/images/home-tribute-2.png"
             alt="Kinderen bij De Sjaakies"
             class="rounded-2xl shadow-lg w-full object-cover"
-          />
+          >
         </div>
       </div>
     </div>
 
     <!-- Decorative circle element -->
-    <div class="absolute -left-32 top-1/4 w-64 h-64 bg-secondary rounded-full opacity-30 pointer-events-none hidden xl:block"></div>
+    <div class="absolute -left-32 top-1/4 w-64 h-64 bg-secondary rounded-full opacity-30 pointer-events-none hidden xl:block" />
   </section>
 </template>
