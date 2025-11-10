@@ -1,15 +1,6 @@
 <template>
   <header class="bg-white">
     <nav class="container mx-auto flex items-center justify-between px-8 py-4">
-      <!-- Logo -->
-      <NuxtLink
-        to="/"
-        class="flex items-center"
-      >
-        <div class="w-12 h-12 bg-yellow-300 rounded-lg flex items-center justify-center text-2xl font-bold">
-          🚴
-        </div>
-      </NuxtLink>
 
       <!-- Navigation Links -->
       <div class="flex gap-8 text-gray-800 font-medium">

@@ -15,6 +15,10 @@ export default {
         primary: "#264E60",
         secondary: "#FFF2B7",
       },
+      fontFamily: {
+        sans: ["Average Sans", "sans-serif"],
+        heading: ["Fraunces", "serif"],
+      },
     },
   },
   plugins: [],

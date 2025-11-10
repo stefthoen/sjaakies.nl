@@ -53,8 +53,5 @@
         </div>
       </div>
     </div>
-
-    <!-- Decorative circle element -->
-    <div class="absolute -left-32 top-1/4 w-64 h-64 bg-secondary rounded-full opacity-30 pointer-events-none hidden xl:block" />
   </section>
 </template>
