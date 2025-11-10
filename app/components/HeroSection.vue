@@ -1,3 +1,9 @@
+<script setup lang="ts">
+defineProps<{
+  compact?: boolean;
+}>();
+</script>
+
 <template>
   <section class="relative overflow-hidden">
     <div class="container mx-auto px-8 py-16">
@@ -12,23 +18,25 @@
         </div>
 
         <!-- Right: Content -->
-        <div class="bg-secondary rounded-2xl p-12 relative">
-          <h1 class="text-5xl font-bold mb-6">
-            Ben jij de Sjaak?
-          </h1>
-          <p class="text-gray-800 text-lg mb-8 leading-relaxed">
-            De Sjaakies brengen kinderen samen door sportieve en culturele
-            activiteiten te organiseren. In combinatie met leuke activiteiten
-            veiligheid en welzijn en en veel beweging van Westlandse kinderen
-            te bevorderen. En vooral ook om Sjaak van der Ende levend te houden
-            en te laten zien hoe hij leefde en waar hij voor stond.
-          </p>
-          <NuxtLink
-            to="/meedoen"
-            class="inline-block bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full font-medium transition"
-          >
-            Word de Sjaak! →
-          </NuxtLink>
+        <div class="bg-gradient-to-r from-[#FFEB8C] to-secondary rounded-2xl p-12 relative">
+          <div :class="compact ? 'max-w-screen-sm' : ''">
+            <h1 class="text-8xl font-bold mb-6">
+              Ben jij de Sjaak?
+            </h1>
+            <p class="text-gray-800 text-lg mb-8 leading-relaxed">
+              De Sjaakies brengen kinderen samen door sportieve en culturele
+              activiteiten te organiseren. In combinatie met leuke activiteiten
+              veiligheid en welzijn en en veel beweging van Westlandse kinderen
+              te bevorderen. En vooral ook om Sjaak van der Ende levend te houden
+              en te laten zien hoe hij leefde en waar hij voor stond.
+            </p>
+            <NuxtLink
+              to="/meedoen"
+              class="inline-block bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full font-medium transition"
+            >
+              Word de Sjaak! →
+            </NuxtLink>
+          </div>
         </div>
       </div>
     </div>

@@ -6,6 +6,7 @@ interface Props {
   description?: string
   buttonText?: string
   buttonLink?: string
+  compact?: boolean
 }
 
 const props = defineProps<Props>()
@@ -15,8 +16,8 @@ const props = defineProps<Props>()
   <section class="relative overflow-hidden bg-white">
     <div class="container mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-1">
-        <!-- Left: Image (3 cols = 25%) -->
-        <div class="relative lg:col-span-3 h-[400px] lg:h-[700px]">
+        <!-- Left: Image (4 cols = 33%) -->
+        <div class="relative lg:col-span-4 h-[400px] lg:h-[700px]">
           <img
             :src="props.image"
             :alt="props.imageAlt || props.title"
@@ -24,16 +25,16 @@ const props = defineProps<Props>()
           >
         </div>
 
-        <!-- Right: Yellow content area with navigation (9 cols = 75%) -->
-        <div class="bg-secondary rounded-[2vw] p-8 lg:p-12 relative lg:col-span-9 h-[600px] lg:h-[700px] flex flex-col">
+        <!-- Right: Yellow content area with navigation (8 cols = 67%) -->
+        <div class="bg-gradient-to-r from-[#FFEB8C] to-secondary rounded-[2vw] p-8 lg:p-12 relative lg:col-span-8 h-[600px] lg:h-[700px] flex flex-col">
           <!-- Navigation at top -->
           <div class="mb-8 lg:mb-12">
             <MainNavigation />
           </div>
 
           <!-- Content -->
-          <div class="flex-grow flex flex-col justify-center">
-            <h1 class="text-4xl lg:text-5xl font-bold mb-6">
+          <div class="flex-grow flex flex-col justify-center" :class="props.compact ? 'max-w-3xl' : ''">
+            <h1 class="text-8xl font-heading font-bold tracking-[-0.03em] mb-6">
               {{ props.title }}
             </h1>
 
@@ -47,7 +48,7 @@ const props = defineProps<Props>()
             <NuxtLink
               v-if="props.buttonText && props.buttonLink"
               :to="props.buttonLink"
-              class="inline-block bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full font-medium transition w-fit"
+              class="inline-block bg-primary hover:bg-primary/90 outline outline-2 outline-dashed outline-primary outline-offset-1 text-xl text-white px-8 py-3 rounded-full font-medium transition w-fit"
             >
               {{ props.buttonText }}
             </NuxtLink>
