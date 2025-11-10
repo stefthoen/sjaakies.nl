@@ -9,7 +9,7 @@
         <!-- News Card 1 -->
         <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition">
           <img
-            src="/images/news-thumbnail.png"
+            src="/images/news-thumbnail.jpg"
             alt="De Sjaakies ontvangen donatie tijdens Profronde Westland"
             class="w-full h-64 object-cover"
           >
@@ -34,7 +34,7 @@
         <!-- News Card 2 -->
         <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition">
           <img
-            src="/images/news-thumbnail.png"
+            src="/images/news-thumbnail.jpg"
             alt="De Sjaakies ontvangen donatie tijdens Profronde Westland"
             class="w-full h-64 object-cover"
           >

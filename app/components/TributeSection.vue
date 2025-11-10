@@ -41,12 +41,12 @@
         <!-- Right: Images -->
         <div class="space-y-6">
           <img
-            src="/images/home-tribute-1.png"
+            src="/images/home-tribute-1.jpg"
             alt="De Sjaakies groep activiteit"
             class="rounded-2xl shadow-lg w-full object-cover"
           >
           <img
-            src="/images/home-tribute-2.png"
+            src="/images/home-tribute-2.jpg"
             alt="Kinderen bij De Sjaakies"
             class="rounded-2xl shadow-lg w-full object-cover"
           >
