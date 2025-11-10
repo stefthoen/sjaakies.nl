@@ -48,7 +48,7 @@ const props = defineProps<Props>()
             <NuxtLink
               v-if="props.buttonText && props.buttonLink"
               :to="props.buttonLink"
-              class="inline-block bg-primary hover:bg-primary/90 outline outline-2 outline-dashed outline-primary outline-offset-1 text-xl text-white px-8 py-3 rounded-full font-medium transition w-fit"
+              class="inline-block bg-primary hover:bg-primary/90 outline outline-2 outline-dashed outline-primary outline-offset-1 text-xl text-white px-8 py-3 rounded-full font-heading font-medium transition w-fit"
             >
               {{ props.buttonText }}
             </NuxtLink>

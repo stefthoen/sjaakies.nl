@@ -1,38 +1,40 @@
+<script setup lang="ts">
+const NavLink = defineComponent({
+  props: {
+    to: {
+      type: String,
+      required: true,
+    },
+  },
+  setup(props, { slots }) {
+    return () => h(
+      resolveComponent("NuxtLink"),
+      {
+        to: props.to,
+        class: "hover:text-primary transition py-6 px-3 text-lg",
+      },
+      slots.default,
+    );
+  },
+});
+</script>
+
 <template>
   <nav class="flex items-center justify-end w-full">
     <!-- Navigation Links -->
     <div class="flex gap-8 text-gray-800 font-medium">
-      <NuxtLink
-        to="/nieuws"
-        class="hover:text-primary transition"
-      >
+      <NavLink to="/nieuws">
         Nieuws
-      </NuxtLink>
-      <NuxtLink
-        to="/over-ons"
-        class="hover:text-primary transition"
-      >
+      </NavLink>
+      <NavLink to="/over-ons">
         Over ons
-      </NuxtLink>
-      <NuxtLink
-        to="/meedoen"
-        class="hover:text-primary transition"
-      >
+      </NavLink>
+      <NavLink to="/meedoen">
         Meedoen
-      </NuxtLink>
-      <NuxtLink
-        to="/contact"
-        class="hover:text-primary transition"
-      >
+      </NavLink>
+      <NavLink to="/contact">
         Contact
-      </NuxtLink>
-      <NuxtLink
-        to="/inloggen"
-        class="text-gray-800 hover:text-primary transition flex items-center gap-1"
-      >
-        <span>👤</span>
-        <span>Inloggen</span>
-      </NuxtLink>
+      </NavLink>
     </div>
   </nav>
 </template>

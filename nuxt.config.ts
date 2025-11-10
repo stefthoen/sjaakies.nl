@@ -3,6 +3,7 @@ export default defineNuxtConfig({
   modules: ["@nuxt/eslint", "@nuxt/fonts", "@nuxt/image", "@nuxtjs/tailwindcss"],
   devtools: { enabled: true },
   compatibilityDate: "2025-07-15",
+  css: ["@/assets/css/main.css"],
   fonts: {
     families: [
       { name: "Average Sans", provider: "google" },
